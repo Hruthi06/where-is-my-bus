@@ -1,0 +1,25 @@
+name: where_is_my_bus_tumkur
+description: Tumkur bus tracker - OSM + simulated realtime buses (multi-bus)
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  intl: ^0.17.0
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tumkur_routes.json
